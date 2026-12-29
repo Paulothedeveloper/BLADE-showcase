@@ -18,7 +18,7 @@
 - **Transcrever:** a transcrição roda no seu computador. Edite pelo texto e exporte em SRT, VTT ou TXT.
 - **Estilizar:** legenda animada com entrada, saída e destaque na palavra falada.
 - **Tools:** zoom na ênfase, enquadramento 9:16, multicâmera, speed ramp, capítulos, moldura, grade e áudio.
-- **Color:** 28 perfis de entrada, 54 looks, igualar clipes e leitura na tela, aplicados direto no clipe.
+- **Color:** 27 perfis de câmera, 63 looks, Auto Forja que monta os nós sozinha, igualar clipes e leitura na tela, aplicados direto no clipe.
 
 <div align="center">
 <img src="assets/cortar.webp" alt="Painel Cortar" width="270" />
