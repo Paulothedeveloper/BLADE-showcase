@@ -1,8 +1,8 @@
 <div align="center">
 
-<a href="https://paulothedeveloper.github.io/blade/"><img src="assets/banner-motion.gif" alt="BLADE: Corte, legenda e cor no DaVinci" width="880" /></a>
+<a href="https://paulothedeveloper.github.io/BLADE-showcase/"><img src="assets/banner-motion.gif" alt="BLADE: Corte, legenda e cor no DaVinci" width="880" /></a>
 
-**[Ver a vitrine animada](https://paulothedeveloper.github.io/blade/)**
+**[Ver a vitrine animada](https://paulothedeveloper.github.io/BLADE-showcase/)**
 
 </div>
 
@@ -14,7 +14,7 @@
 
 **Corte, legenda e cor sem sair do DaVinci Resolve Studio. Em português, compra única.**
 
-[Ver preços e comprar](https://paulocodex.com/blade) · [Guia de uso](https://paulocodex.com/blade/guia) · [Baixar](https://github.com/Paulothedeveloper/blade/releases/latest)
+[Ver preços e comprar](https://paulocodex.com/blade) · [Guia de uso](https://paulocodex.com/blade/guia) · [Baixar](https://github.com/Paulothedeveloper/BLADE-showcase/releases/latest)
 
 <img src="assets/blade-color.webp" alt="BLADE Color com antes e depois, histograma e looks" width="880" />
 
