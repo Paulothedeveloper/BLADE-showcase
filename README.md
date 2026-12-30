@@ -1,5 +1,13 @@
 <div align="center">
 
+<a href="https://paulothedeveloper.github.io/blade/"><img src="assets/banner-motion.gif" alt="BLADE: Corte, legenda e cor no DaVinci" width="880" /></a>
+
+**[Ver a vitrine animada](https://paulothedeveloper.github.io/blade/)**
+
+</div>
+
+<div align="center">
+
 <img src="assets/blade-logo.png" alt="BLADE" width="110" />
 
 # BLADE
